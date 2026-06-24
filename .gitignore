@@ -1,0 +1,16 @@
+# Dataset and paper assets (hosted on Figshare)
+data/
+public/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# IDE & temp
+.idea/
+docx_extract.json

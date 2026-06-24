@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 60% 3%;
+    --foreground: 195 80% 92%;
+    --card: 210 60% 5%;
+    --card-foreground: 195 80% 92%;
+    --popover: 210 60% 5%;
+    --popover-foreground: 195 80% 92%;
+    --primary: 195 80% 85%;
+    --primary-foreground: 210 60% 3%;
+    --secondary: 210 40% 12%;
+    --secondary-foreground: 195 80% 92%;
+    --muted: 210 30% 15%;
+    --muted-foreground: 195 30% 50%;
+    --accent: 210 40% 12%;
+    --accent-foreground: 195 80% 92%;
+    --destructive: 0 80% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 30% 15%;
+    --input: 210 30% 15%;
+    --ring: 195 80% 70%;
+    --radius: 0.25rem;
+    --sidebar-background: 210 60% 4%;
+    --sidebar-foreground: 195 80% 92%;
+    --sidebar-primary: 195 80% 70%;
+    --sidebar-primary-foreground: 210 60% 3%;
+    --sidebar-accent: 210 40% 12%;
+    --sidebar-accent-foreground: 195 80% 92%;
+    --sidebar-border: 210 30% 15%;
+    --sidebar-ring: 195 80% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #020b14;
+    color: #b8e6f5;
+  }
+
+  code, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 230, 245, 0.15);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 230, 245, 0.3);
+}
+
+/* Canvas ensures full coverage */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Animation for status pulse */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 0.8s ease-in-out infinite;
+}
+
+/* Spin animation for loader */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
