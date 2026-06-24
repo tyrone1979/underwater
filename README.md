@@ -22,9 +22,14 @@ After download, place the CSV files as needed:
 - **Web app:** copy one file to `app/public/samples.csv`
 - **Python analysis:** place both files in a local `data/` directory (not tracked by git)
 
-## Source Code Repository
+## Visualization Tool
 
-https://github.com/tyrone1979/underwater
+| Item | Link |
+|------|------|
+| **Live demo** | https://7ra2ac7erf5lu.ok.kimi.link |
+| **Source code** | https://github.com/tyrone1979/underwater (`app/`) |
+
+Open the live demo in a modern browser to explore the 3D simulation and data dashboard without local setup. For development or custom datasets, clone the repository and run the app locally (see Quick Start).
 
 ## Project Structure
 
